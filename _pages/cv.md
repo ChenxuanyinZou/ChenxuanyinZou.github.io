@@ -45,7 +45,7 @@ Experience
   <div class="cv3-r">2025, 2026<br><span class="cv3-sub">January – April</span></div>
 </div>
 <div class="cv3">
-  <div class="cv3-l"><strong>Biomass Auger Fault Forecasting</strong><br><span class="cv3-sub">Industrial collaboration with Takachar</span></div>
+  <div class="cv3-l"><strong>Biomass Auger Fault Forecasting, Takachar</strong><br><span class="cv3-sub">Industrial collaboration</span></div>
   <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
   <div class="cv3-r">Sep. 2024 – Jan. 2026<br><span class="cv3-sub"></span></div>
 </div>
