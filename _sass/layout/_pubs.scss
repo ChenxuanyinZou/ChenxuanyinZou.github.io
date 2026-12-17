@@ -17,14 +17,14 @@ html[data-theme="dark"] {
 
 .pub-hl {
   display: flex;
-  gap: 1.4em;
+  gap: 1.2em;
   align-items: flex-start;
   margin: 0 0 1.8em;
 }
 .pub-hl__thumb {
   position: relative;
-  flex: 0 0 34%;
-  max-width: 260px;
+  flex: 0 0 24%;
+  max-width: 190px;
   img {
     display: block;
     width: 100%;
@@ -35,11 +35,11 @@ html[data-theme="dark"] {
 }
 .pub-hl__badge {
   position: absolute;
-  top: 8px;
-  left: 8px;
+  top: 6px;
+  left: 6px;
   background: #8b1a1a;
   color: #fff;
-  font-size: 0.68em;
+  font-size: 0.62em;
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 2px;
