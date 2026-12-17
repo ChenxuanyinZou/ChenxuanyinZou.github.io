@@ -185,13 +185,13 @@
   </nav>
   <script>
     /* Build the sidebar contents from the current page:
-       section headings (h1, with h3.home-sub nested) if present, otherwise years. */
+       section headings (h1) if present, otherwise years. */
     document.addEventListener("DOMContentLoaded", function () {
       var nav = document.querySelector(".side-toc"), list = nav.querySelector("ul");
       var root = document.querySelector(".page__content") || document.querySelector(".archive");
       if (!root) return;
       var items = [];
-      var heads = root.querySelectorAll("h1[id], h3.home-sub");
+      var heads = root.querySelectorAll("h1[id]");
       if (heads.length >= 2) {
         heads.forEach(function (h) {
           if (!h.id) h.id = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-");
