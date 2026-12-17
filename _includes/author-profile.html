@@ -178,19 +178,7 @@
     </ul>
     {% if jekyll.environment == "production" %}
     <div class="author__visitor-map">
-      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=tHz9oonV_MUuDHO45uEr2K4skQIGoMgMg7-HnB4Yvac&cl=ffffff&co=2a6f7f&w=a"></script>
-      <script>
-        (function () {
-          var box = document.currentScript.parentNode;
-          function strip() {
-            box.querySelectorAll("a[href]").forEach(function (a) {
-              a.removeAttribute("href"); a.removeAttribute("target"); a.style.cursor = "default";
-            });
-          }
-          new MutationObserver(strip).observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ["href"] });
-          strip();
-        })();
-      </script>
+      <img src="https://mapmyvisitors.com/map.png?d=tHz9oonV_MUuDHO45uEr2K4skQIGoMgMg7-HnB4Yvac&cl=ffffff&co=2a6f7f" alt="Visitor map" loading="lazy">
     </div>
     {% endif %}
   </div>
