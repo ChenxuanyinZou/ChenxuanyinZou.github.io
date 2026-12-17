@@ -31,7 +31,7 @@ Education
   <div class="cv3-r">Sep. 2016 – Jun. 2020<br><span class="cv3-sub">GPA 3.8/5.0</span></div>
 </div>
 
-Research &amp; Industrial Experience
+Experience
 ======
 
 <div class="cv3">
@@ -40,32 +40,15 @@ Research &amp; Industrial Experience
   <div class="cv3-r">Jan. 2024 – Present<br><span class="cv3-sub"></span></div>
 </div>
 <div class="cv3">
+  <div class="cv3-l"><strong>Teaching Assistant, University of British Columbia</strong><br><span class="cv3-sub">CHBE 356 Process Dynamics and Control</span></div>
+  <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
+  <div class="cv3-r">2025, 2026<br><span class="cv3-sub">January – April</span></div>
+</div>
+<div class="cv3">
   <div class="cv3-l"><strong>Biomass Auger Fault Forecasting</strong><br><span class="cv3-sub">Industrial collaboration with Takachar</span></div>
   <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub">Interpretable moving-horizon forecasting</span></div>
   <div class="cv3-r">Sep. 2024 – Jan. 2026<br><span class="cv3-sub"></span></div>
 </div>
-
-Presentations
-======
-
-<div class="cv3">
-  <div class="cv3-l"><strong>3MT Presentation</strong><br><span class="cv3-sub">Norman Epstein Memorial Lecture</span></div>
-  <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub">UBC CHBE</span></div>
-  <div class="cv3-r">Dec. 2025<br><span class="cv3-sub"></span></div>
-</div>
-
-Teaching Assistant
-======
-
-<div class="cv3">
-  <div class="cv3-l"><strong>CHBE 356 Process Dynamics and Control</strong><br><span class="cv3-sub">University of British Columbia</span></div>
-  <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
-  <div class="cv3-r">2025, 2026<br><span class="cv3-sub">January – April</span></div>
-</div>
-
-Academic Training
-======
-
 <div class="cv3">
   <div class="cv3-l"><strong>Summer School on Renewable Energy Forecasting &amp; Modeling</strong><br><span class="cv3-sub">Mixed-integer programming for power-grid supply planning in Northern BC</span></div>
   <div class="cv3-m">Kelowna, Canada<br><span class="cv3-sub">BIRS / UBC Okanagan</span></div>
