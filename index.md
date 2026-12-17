@@ -24,10 +24,13 @@ My research develops **optimization algorithms for interpretable machine learnin
 - Constrained optimal control of nonlinear systems.
 - Data-driven monitoring and forecasting for process systems.
 
-News
+Recent News
 ======
+{% assign news_cutoff = site.time | date: "%s" | minus: 31536000 %}
 <ul style="list-style:none;margin-left:0">
-{% for post in site.posts limit:4 %}
+{% for post in site.posts %}
+  {% assign post_ts = post.date | date: "%s" | plus: 0 %}
+  {% if post_ts < news_cutoff %}{% break %}{% endif %}
   <li style="margin-bottom:0.4em"><strong>{{ post.date | date: "%Y.%m" }}</strong> &nbsp; {{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</li>
 {% endfor %}
 </ul>
