@@ -76,3 +76,16 @@ html[data-theme="dark"] {
   a.cv-btn, a.cv-btn:visited { display: inline-block; background: #2a6f7f; color: #fff; text-decoration: none;
     font-size: 0.85em; font-weight: 600; padding: 0.45em 1em; border-radius: 4px; }
   a.cv-btn:hover { background: #22596a; } }
+
+/* CV three-column rows (Education / Experience / Training) */
+.cv3 { display: grid; grid-template-columns: minmax(0,2.3fr) minmax(0,1.5fr) minmax(0,1.3fr); gap: 0 1em; font-size: 0.88em; line-height: 1.5; margin-bottom: 1em; color: var(--pub-title); }
+.cv3-m { text-align: center; }
+.cv3-r { text-align: right; }
+.cv3-sub { color: var(--pub-authors); font-style: italic; }
+.cv3-m, .cv3-r { color: var(--pub-authors); }
+.cv-talks { list-style: none; padding-left: 0; margin-left: 0; font-size: 0.88em;
+  li { display: flex; justify-content: space-between; gap: 1em; color: var(--pub-summary); } }
+@media (max-width: 640px) {
+  .cv3 { grid-template-columns: 1fr; }
+  .cv3-m, .cv3-r { text-align: left; }
+}
