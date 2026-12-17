@@ -60,3 +60,15 @@ html[data-theme="dark"] {
   .pub-hl { flex-direction: column; }
   .pub-hl__thumb { flex: none; max-width: 100%; width: 100%; }
 }
+
+/* CV page */
+.cv-summary { font-size: 0.95em; color: var(--pub-summary); }
+.cv-entry { margin: 0 0 1.1em; font-size: 0.9em; line-height: 1.5;
+  ul { margin: 0.3em 0 0 1.2em; } li { margin-bottom: 0.2em; color: var(--pub-summary); } }
+.cv-head { display: flex; justify-content: space-between; gap: 1em; color: var(--pub-title); }
+.cv-sub { color: var(--pub-authors); font-style: italic; }
+.cv-date { flex: none; color: var(--pub-authors); font-size: 0.92em; white-space: nowrap; margin-left: auto; padding-left: 1em; }
+.cv-list { list-style: none; margin-left: 0; font-size: 0.9em;
+  li { display: flex; justify-content: space-between; margin-bottom: 0.3em; color: var(--pub-summary); } }
+.cv-pubs { font-size: 0.9em; line-height: 1.5; li { margin-bottom: 0.8em; color: var(--pub-authors); }
+  a { font-weight: 600; } strong { color: var(--pub-me); } em { color: var(--pub-venue); } }
