@@ -6,10 +6,6 @@ author_profile: true
 hide_title: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">Full list on <a href="{{site.author.googlescholar}}">Google Scholar</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
 {% assign items = site.publications | sort: "date" | reverse %}
