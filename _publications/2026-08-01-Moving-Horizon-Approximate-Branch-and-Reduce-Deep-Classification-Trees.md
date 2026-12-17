@@ -6,6 +6,10 @@ permalink: /publication/2026-08-01-Moving-Horizon-Approximate-Branch-and-Reduce-
 excerpt: 'Despite the importance for interpretability, decision trees face severe scalability challenges. Existing global optimal methods are often limited by binary feature selection and shallow tree depths, whereas traditional heuristic approaches frequently sacrifice predictive accuracy. To overcome these limitations, this paper proposes a moving-horizon approximate branch-and-reduce method to train near-optimal deep classification trees on large-scale datasets with continuous features.'
 date: 2026-08-01
 venue: 'Transactions on Machine Learning Research'
+authors: 'Chenxuanyin Zou, Jiayang Ren, Qiangqiang Mao, Jing Liu, Marcus Lai, Yankai Cao'
+venue_short: 'Transactions on Machine Learning Research (TMLR), 2026'
+arxivurl: 'https://arxiv.org/abs/2609.38194'
+codeurl: 'https://github.com/YankaiGroup/MHABR.jl'
 paperurl: 'https://openreview.net/forum?id=4Sq5Byd4yS'
 citation: 'Chenxuanyin Zou, Jiayang Ren, Qiangqiang Mao, Jing Liu, Marcus Lai, & Yankai Cao. (2026). &quot;A Moving-Horizon Approximate Branch-and-Reduce Method for Deep Classification Trees.&quot; <i>Transactions on Machine Learning Research</i>.'
 ---

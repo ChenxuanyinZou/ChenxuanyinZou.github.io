@@ -1,0 +1,13 @@
+{% include base_path %}
+<li class="pub-item" style="margin-bottom:1.1em;line-height:1.5">
+  <strong>{% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</strong><br>
+  <span>{{ post.authors | default: "" | replace: "Chenxuanyin Zou", "<strong>Chenxuanyin Zou</strong>" }}</span><br>
+  <em>{{ post.venue_short | default: post.venue }}</em>{% if post.note %} &middot; <strong style="color:#c0392b">{{ post.note }}</strong>{% endif %}<br>
+  <span style="font-size:0.85em">
+    {% if post.paperurl %}[<a href="{{ post.paperurl }}">Paper</a>] {% endif %}
+    {% if post.arxivurl and post.arxivurl != post.paperurl %}[<a href="{{ post.arxivurl }}">arXiv</a>] {% endif %}
+    {% if post.codeurl %}[<a href="{{ post.codeurl }}">Code</a>] {% endif %}
+    {% if post.bibtexurl %}[<a href="{{ post.bibtexurl }}">BibTeX</a>] {% endif %}
+    [<a href="{{ base_path }}{{ post.url }}">Abstract</a>]
+  </span>
+</li>
