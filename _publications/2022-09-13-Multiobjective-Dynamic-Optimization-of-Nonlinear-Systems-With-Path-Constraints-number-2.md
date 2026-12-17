@@ -1,4 +1,5 @@
 ---
+selected: true
 title: "Multiobjective Dynamic Optimization of Nonlinear Systems With Path Constraints"
 collection: publications
 category: manuscripts

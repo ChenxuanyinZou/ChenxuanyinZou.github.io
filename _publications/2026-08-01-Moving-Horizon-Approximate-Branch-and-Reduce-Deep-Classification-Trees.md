@@ -1,4 +1,5 @@
 ---
+selected: true
 title: "A Moving-Horizon Approximate Branch-and-Reduce Method for Deep Classification Trees"
 collection: publications
 category: manuscripts

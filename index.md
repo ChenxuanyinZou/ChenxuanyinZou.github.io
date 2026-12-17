@@ -32,3 +32,13 @@ News
 {% endfor %}
 </ul>
 <p style="margin-top:-0.4em"><a href="{{ base_path }}/news/">All news →</a></p>
+
+Selected Publications
+======
+{% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+<div class="pub-list">
+{% for post in selected %}
+  {% include pub-highlight.html %}
+{% endfor %}
+</div>
+<p><a href="{{ base_path }}/publications/">All publications →</a></p>

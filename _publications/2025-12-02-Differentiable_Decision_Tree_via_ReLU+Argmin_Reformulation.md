@@ -1,4 +1,5 @@
 ---
+selected: true
 title: "Differentiable Decision Tree via ReLU+Argmin Reformulation"
 collection: publications
 category: conferences
