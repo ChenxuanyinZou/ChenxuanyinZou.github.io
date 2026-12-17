@@ -35,7 +35,7 @@ Experience
 ======
 
 <div class="cv3">
-  <div class="cv3-l"><strong>Research Assistant, University of British Columbia</strong><br><span class="cv3-sub">Optimal and differentiable decision trees, mixed-integer optimization</span></div>
+  <div class="cv3-l"><strong>Research Assistant, University of British Columbia</strong><br><span class="cv3-sub">Optimal decision trees, mixed-integer optimization</span></div>
   <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
   <div class="cv3-r">Jan. 2024 – Present<br><span class="cv3-sub"></span></div>
 </div>
@@ -46,7 +46,7 @@ Experience
 </div>
 <div class="cv3">
   <div class="cv3-l"><strong>Biomass Auger Fault Forecasting</strong><br><span class="cv3-sub">Industrial collaboration with Takachar</span></div>
-  <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub">Interpretable moving-horizon forecasting</span></div>
+  <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
   <div class="cv3-r">Sep. 2024 – Jan. 2026<br><span class="cv3-sub"></span></div>
 </div>
 <div class="cv3">
