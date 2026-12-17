@@ -11,7 +11,6 @@ redirect_from:
 
 <div class="cv" markdown="1">
 
-<p class="cv-download"><a class="cv-btn" href="{{ base_path }}/files/cv.pdf"><i class="fas fa-file-pdf"></i> Download full CV (PDF)</a></p>
 
 Education
 ======
