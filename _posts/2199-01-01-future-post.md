@@ -6,4 +6,4 @@ tags:
   - paper accepted
 ---
 
-Qiangqiang Mao's work "[Differentiable Decision Tree via "ReLU+Argmin" Reformulation](https://openreview.net/forum?id=F11iEhKoYp)" is accepted as Spotlight by Conference on Neural Information Processing Systems (NeurIPS).
+Our work "[Differentiable Decision Tree via "ReLU+Argmin" Reformulation](https://openreview.net/forum?id=F11iEhKoYp)" is accepted as a Spotlight paper at the Conference on Neural Information Processing Systems (NeurIPS 2025).
