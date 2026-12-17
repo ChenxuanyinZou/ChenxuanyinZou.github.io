@@ -1,5 +1,5 @@
 {% include base_path %}
-<div class="pub-hl">
+<div class="pub-hl" data-toc-year="{{ post.date | date: '%Y' }}">
   <div class="pub-hl__thumb">
     {% if post.thumbnail %}<img src="{{ base_path }}/images/{{ post.thumbnail }}" alt="{{ post.title }}" loading="lazy">{% endif %}
     {% if post.badge %}<span class="pub-hl__badge">{{ post.badge }}</span>{% endif %}

@@ -129,7 +129,7 @@ html[data-theme="dark"] { --cv-rule: rgba(255, 255, 255, 0.16); }
 
 
 /* Masthead: light teal bar with an optimization-contour motif on the right edge */
-:root { --masthead-bg: #e8f2f4; }
+:root { --masthead-bg: #f3f4f6; }
 html[data-theme="dark"] { --masthead-bg: #23353a; }
 .masthead {
   background-color: var(--masthead-bg);
@@ -171,10 +171,12 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
   .side-toc a { display: block; padding: 0.3em 0 0.3em 0.75em; border-left: 2px solid var(--global-border-color); color: #5b6270; text-decoration: none; }
   .side-toc a:hover { color: var(--pub-venue); }
   .side-toc a.is-active { color: var(--pub-venue); border-left-color: var(--pub-venue); }
+  .side-toc li.side-toc__sub a { margin-left: 0.75em; }
+  .side-toc[hidden] { display: none; }
   html[data-theme="dark"] .side-toc a { color: #c3c8d0; }
   html[data-theme="dark"] .side-toc a.is-active, html[data-theme="dark"] .side-toc a:hover { color: var(--pub-venue); }
 }
-.page__content h1[id] { scroll-margin-top: 80px; }
+.page__content h1[id], .page__content h3.home-sub, .archive h1[id], [data-toc-year] { scroll-margin-top: 80px; }
 
 /* Sidebar links as an icon-only row (desktop); mobile dropdown keeps labels */
 @media (min-width: 925px) {
