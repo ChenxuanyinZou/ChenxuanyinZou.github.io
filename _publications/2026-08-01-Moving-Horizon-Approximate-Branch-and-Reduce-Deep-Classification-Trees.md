@@ -12,6 +12,7 @@ authors_short: "Zou C., Ren J., Mao Q., Liu J., Lai M., and Cao Y."
 summary: "Trains near-optimal deep classification trees on datasets with up to 60M samples by combining branch-and-reduce on the root split, a CART rollout for the subtrees, and moving-horizon refinement."
 authors: 'Chenxuanyin Zou, Jiayang Ren, Qiangqiang Mao, Jing Liu, Marcus Lai, Yankai Cao'
 venue_short: 'Transactions on Machine Learning Research (TMLR), 2026'
+note: 'J2C Certification'
 arxivurl: 'https://arxiv.org/abs/2609.38194'
 codeurl: 'https://github.com/YankaiGroup/MHABR.jl'
 paperurl: 'https://openreview.net/forum?id=4Sq5Byd4yS'

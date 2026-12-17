@@ -12,7 +12,7 @@ authors_short: "Mao Q., Ren J., Wang Y., Zou C., Zheng J., and Cao Y."
 summary: "RADDT: an exact \"ReLU+Argmin\" reformulation of hard-split oblique trees that enables gradient-based training of deep trees on million-scale datasets with multi-GPU parallelism."
 authors: 'Qiangqiang Mao, Jiayang Ren, Yixiu Wang, Chenxuanyin Zou, Jingjing Zheng, Yankai Cao'
 venue_short: 'NeurIPS 2025'
-note: 'Spotlight'
+note: 'Spotlight Paper'
 paperurl: 'https://openreview.net/forum?id=F11iEhKoYp'
 citation: 'Qiangqiang Mao, Jiayang Ren, Yixiu Wang, Chenxuanyin Zou, Jingjing Zheng, & Yankai Cao.  &quot;Differentiable Decision Tree via ReLU+Argmin Reformulation.&quot; In <i>Advances in Neural Information Processing Systems</i>, volume 38, pp. 166874–166909, 2025.'
 # Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
