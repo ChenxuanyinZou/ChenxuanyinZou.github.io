@@ -10,6 +10,9 @@ redirect_from:
 
 {% include base_path %}
 
+About Me
+======
+
 Hi! I'm Chenxuanyin Zou, a PhD student in [Chemical and Biological Engineering](https://chbe.ubc.ca/) at the University of British Columbia, advised by [Prof. Yankai Cao](https://chbe.ubc.ca/yankai-cao/). I also serve as a teaching assistant for [CHBE 356](https://vancouver.calendar.ubc.ca/course-descriptions/courses/chbev-356-process-dynamics-and-control) (Process Dynamics and Control). Before UBC, I received my M.S. in Control Theory and Control Engineering (2023) and B.S. in Automation (2020) from Northeastern University.
 
 News
