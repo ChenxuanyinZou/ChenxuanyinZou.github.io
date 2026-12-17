@@ -146,6 +146,6 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
 @media (min-width: 925px) {
   .masthead .greedy-nav .visible-links { margin-left: calc(21.28% - 1rem); }
   .masthead .greedy-nav .visible-links li:first-child {
-    position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+    position: absolute; left: 1rem; top: 50%; transform: translateY(-50%);
   }
 }
