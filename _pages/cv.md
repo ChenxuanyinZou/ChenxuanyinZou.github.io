@@ -55,7 +55,6 @@ Selected Awards
   <li><span>Dabrowski &amp; Shepherd Award in Environmental Engineering, UBC</span><span class="cv-date">2024W</span></li>
   <li><span>Outstanding Master's Thesis Award (&lt;2%), Northeastern University</span><span class="cv-date">2023</span></li>
   <li><span>Suzhou Industrial Park Enterprise Scholarship (1/31)</span><span class="cv-date">2023</span></li>
-  <li><span>Meritorious Winner, MCM/ICM</span><span class="cv-date">2019</span></li>
 </ul>
 
 Publications
