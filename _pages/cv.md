@@ -35,12 +35,12 @@ Experience
 ======
 
 <div class="cv3">
-  <div class="cv3-l"><strong>Research Assistant, University of British Columbia</strong><br><span class="cv3-sub">Optimal decision trees, mixed-integer optimization</span></div>
+  <div class="cv3-l"><strong>Research Assistant, UBC Vancouver</strong><br><span class="cv3-sub">Optimal decision trees, mixed-integer optimization</span></div>
   <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
   <div class="cv3-r">Jan. 2024 – Present<br><span class="cv3-sub"></span></div>
 </div>
 <div class="cv3">
-  <div class="cv3-l"><strong>Teaching Assistant, University of British Columbia</strong><br><span class="cv3-sub">CHBE 356 Process Dynamics and Control</span></div>
+  <div class="cv3-l"><strong>Teaching Assistant, UBC Vancouver</strong><br><span class="cv3-sub">CHBE 356 Process Dynamics and Control</span></div>
   <div class="cv3-m">Vancouver, Canada<br><span class="cv3-sub"></span></div>
   <div class="cv3-r">2025, 2026<br><span class="cv3-sub">January – April</span></div>
 </div>
