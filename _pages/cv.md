@@ -64,9 +64,5 @@ Selected Awards
   <li><span>Suzhou Industrial Park Enterprise Scholarship (1/31)</span><span class="cv-date">2023</span></li>
 </ul>
 
-Publications
-======
-
-See the [Publications]({{ base_path }}/publications/) page or [Google Scholar]({{ site.author.googlescholar }}) for the full list.
 
 </div>
