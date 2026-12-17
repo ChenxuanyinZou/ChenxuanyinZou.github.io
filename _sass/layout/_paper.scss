@@ -1,0 +1,22 @@
+/* "Sheet of paper" layout: white content card on a light grey page (desktop only) */
+:root { --page-outer-bg: #eeede9; }
+html[data-theme="dark"] { --page-outer-bg: #1e2023; }
+
+@include breakpoint($large) {
+  html, body { background: var(--page-outer-bg); }
+
+  #main {
+    background: var(--global-bg-color);
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 8px 28px rgba(0, 0, 0, 0.07);
+    padding-top: 2em;
+    padding-bottom: 2em;
+    margin-bottom: 2.5em;
+  }
+
+  html[data-theme="dark"] #main {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 28px rgba(0, 0, 0, 0.35);
+  }
+
+  .page__footer { background: var(--page-outer-bg); }
+}

@@ -6,7 +6,6 @@ permalink: /publication/2025-02-27-A-Survey-on-Diffusion-Models-for-Anomaly-Dete
 excerpt: 'Diffusion models (DMs) have emerged as a powerful class of generative AI models, showing remarkable potential in anomaly detection (AD) tasks across various domains, such as cybersecurity, fraud detection, healthcare, and manufacturing. The intersection of these two fields, termed diffusion models for anomaly detection (DMAD), offers promising solutions for identifying deviations in increasingly complex and high-dimensional data. In this survey, we review recent advances in DMAD research. We begin by presenting the fundamental concepts of AD and DMs, followed by a comprehensive analysis of classic DM architectures including DDPMs, DDIMs, and Score SDEs. We further categorize existing DMAD methods into reconstruction-based, density-based, and hybrid approaches, providing detailed examinations of their methodological innovations. We also explore the diverse tasks across different data modalities, encompassing image, time series, video, and multimodal data analysis. Furthermore, we discuss critical challenges and emerging research directions, including computational efficiency, model interpretability, robustness enhancement, edge-cloud collaboration, and integration with large language models.'
 date: 2025-02-27
 venue: 'arXiv.org Preprint'
-topic: "ai"
 thumbnail: "pubs/2025-arxiv-dmad-survey.png"
 badge: "arXiv 2025"
 authors_short: "Liu J., Ma Z., Wang Z., Zou C., Ren J., Wang Z., Song L., Hu B., Liu Y., and Leung V.C.M."

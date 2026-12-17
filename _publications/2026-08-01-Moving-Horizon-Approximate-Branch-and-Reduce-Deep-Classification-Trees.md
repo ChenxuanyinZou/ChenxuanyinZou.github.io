@@ -6,7 +6,6 @@ permalink: /publication/2026-08-01-Moving-Horizon-Approximate-Branch-and-Reduce-
 excerpt: 'Despite the importance for interpretability, decision trees face severe scalability challenges. Existing global optimal methods are often limited by binary feature selection and shallow tree depths, whereas traditional heuristic approaches frequently sacrifice predictive accuracy. To overcome these limitations, this paper proposes a moving-horizon approximate branch-and-reduce method to train near-optimal deep classification trees on large-scale datasets with continuous features.'
 date: 2026-08-01
 venue: 'Transactions on Machine Learning Research'
-topic: "trees"
 thumbnail: "pubs/2026-tmlr-mhabr.png"
 badge: "TMLR 2026"
 authors_short: "Zou C., Ren J., Mao Q., Liu J., Lai M., and Cao Y."

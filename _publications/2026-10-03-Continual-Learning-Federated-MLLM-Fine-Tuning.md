@@ -6,7 +6,6 @@ permalink: /publication/2026-10-03-Continual-Learning-Federated-MLLM-Fine-Tuning
 excerpt: 'We propose FedCMM (Federated Continual Multimodal Learning), which tackles catastrophic forgetting in federated fine-tuning of multimodal large language models at three levels: modality-aware elastic weight consolidation, local generative replay of embedding-level samples without sharing raw data, and task-similarity-aware gradient aggregation.'
 date: 2026-10-03
 venue: 'IEEE Journal of Selected Topics in Signal Processing'
-topic: "ai"
 thumbnail: "pubs/2026-jstsp-fedcmm.png"
 badge: "IEEE JSTSP 2026"
 authors_short: "Liu J., Zou C., Ren J., Fang G., Li C., Wang Y., Ma Z., and Hu B."

@@ -11,12 +11,9 @@ author_profile: true
 
 {% include base_path %}
 
-{% for topic in site.publication_topics %}
-  {% assign items = site.publications | where: "topic", topic[0] | sort: "date" | reverse %}
-  {% if items.size > 0 %}
-    <h2 class="pub-topic">{{ topic[1].title }}</h2>
-    {% for post in items %}
-      {% include pub-highlight.html %}
-    {% endfor %}
-  {% endif %}
+{% assign items = site.publications | sort: "date" | reverse %}
+<div class="pub-list">
+{% for post in items %}
+  {% include pub-highlight.html %}
 {% endfor %}
+</div>
