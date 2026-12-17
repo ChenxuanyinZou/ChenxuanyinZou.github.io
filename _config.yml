@@ -92,6 +92,14 @@ publication_category:
   conferences:
     title: 'Conference Papers'
 
+publication_topics:
+  trees:
+    title: 'Interpretable Machine Learning & Decision Trees'
+  ai:
+    title: 'Trustworthy & Generative AI'
+  control:
+    title: 'Optimization & Control'
+
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
