@@ -102,6 +102,8 @@ html[data-theme="dark"] {
 html[data-theme="dark"] .news-item__body { background: rgba(255, 255, 255, 0.05); }
 
 /* Hairline separators between CV items within a section */
-.cv3 + .cv3 { border-top: 1px solid var(--global-border-color); padding-top: 0.8em; }
+:root { --cv-rule: #d9d9d9; }
+html[data-theme="dark"] { --cv-rule: rgba(255, 255, 255, 0.16); }
+.cv3 + .cv3 { border-top: 1px solid var(--cv-rule); padding-top: 0.8em; }
 .cv3 { margin-bottom: 0.8em; }
-.cv-list li + li { border-top: 1px solid var(--global-border-color); padding-top: 0.35em; }
+.cv-list li + li { border-top: 1px solid var(--cv-rule); padding-top: 0.35em; }
