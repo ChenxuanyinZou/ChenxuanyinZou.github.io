@@ -26,9 +26,9 @@ author:
   avatar           : "profile.jpg"
   name             : "Chenxuanyin Zou"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student in UBC"
-  location         : "Vancouver, Canada"
-  employer         : "University of British Columbia"
+  bio              : "PhD Student, University of British Columbia, Vancouver, Canada"
+  location         : # "Vancouver, Canada"
+  employer         : # "University of British Columbia"
   uri              : # URL
   email            : "zcxy@mail.ubc.ca" 
 
@@ -39,7 +39,7 @@ author:
   openreview       : "https://openreview.net/profile?id=%7EChenxuanyin_Zou1"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/0000-0002-7439-3551"
+  orcid            : # "https://orcid.org/0000-0002-7439-3551"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
