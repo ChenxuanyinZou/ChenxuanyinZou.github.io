@@ -3,14 +3,14 @@
   --pub-title: #1f1f1f;
   --pub-authors: #5f6368;
   --pub-me: #1f1f1f;
-  --pub-venue: #8b1a1a;
+  --pub-venue: #2a6f7f;
   --pub-summary: #3c4043;
 }
 html[data-theme="dark"] {
   --pub-title: #f1f1f1;
   --pub-authors: #a9adb3;
   --pub-me: #ffffff;
-  --pub-venue: #e57373;
+  --pub-venue: #7cc4d1;
   --pub-summary: #d4d6d9;
 }
 .pub-list { margin-top: 1.4em; }
@@ -37,7 +37,7 @@ html[data-theme="dark"] {
   position: absolute;
   top: 6px;
   left: 6px;
-  background: #8b1a1a;
+  background: #2a6f7f;
   color: #fff;
   font-size: 0.62em;
   font-weight: 700;
