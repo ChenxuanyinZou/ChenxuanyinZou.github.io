@@ -9,7 +9,7 @@ venue: 'IEEE Transactions on Systems, Man, and Cybernetics: Systems'
 thumbnail: "pubs/2022-tsmc-modop.png"
 badge: "IEEE TSMC 2022"
 authors_short: "Fu J., Zou C., Zhang M., Lu X., and Li Y."
-summary: "Adaptive ε-constraint algorithms for multiobjective dynamic optimization that satisfy path constraints, with guaranteed convergence in finitely many iterations."
+summary: "Adaptive ε-constraint algorithms with finite convergence and path-constraint guarantees."
 authors: 'Jun Fu, Chenxuanyin Zou, Mingsheng Zhang, Xinglong Lu, Yuzhe Li'
 venue_short: 'IEEE Transactions on Systems, Man, and Cybernetics: Systems, 53(3), 2022'
 #slidesurl: 'https://academicpages.github.io/files/slides2.pdf'

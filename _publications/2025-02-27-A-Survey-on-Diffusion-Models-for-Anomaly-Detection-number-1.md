@@ -9,7 +9,7 @@ venue: 'arXiv.org Preprint'
 thumbnail: "pubs/2025-arxiv-dmad-survey.png"
 badge: "arXiv 2025"
 authors_short: "Liu J., Ma Z., Wang Z., Zou C., Ren J., Wang Z., Song L., Hu B., Liu Y., and Leung V.C.M."
-summary: "A survey of diffusion models for anomaly detection across image, time-series, video and multimodal data, covering reconstruction-based, density-based and hybrid methods."
+summary: "A survey of diffusion models for anomaly detection across modalities."
 authors: 'Jing Liu, Zhenchao Ma, Zepu Wang, Chenxuanyin Zou, Jiayang Ren, Zehua Wang, Liang Song, Bo Hu, Yang Liu, Victor C.M. Leung'
 venue_short: 'arXiv preprint arXiv:2501.11430, 2025'
 arxivurl: 'https://arxiv.org/abs/2501.11430'

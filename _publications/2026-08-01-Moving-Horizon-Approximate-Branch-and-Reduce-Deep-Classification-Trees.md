@@ -9,7 +9,7 @@ venue: 'Transactions on Machine Learning Research'
 thumbnail: "pubs/2026-tmlr-mhabr.png"
 badge: "TMLR 2026"
 authors_short: "Zou C., Ren J., Mao Q., Liu J., Lai M., and Cao Y."
-summary: "Trains near-optimal deep classification trees on datasets with up to 60M samples by combining branch-and-reduce on the root split, a CART rollout for the subtrees, and moving-horizon refinement."
+summary: "Near-optimal deep classification trees on datasets with up to 60M samples."
 authors: 'Chenxuanyin Zou, Jiayang Ren, Qiangqiang Mao, Jing Liu, Marcus Lai, Yankai Cao'
 venue_short: 'Transactions on Machine Learning Research (TMLR), 2026'
 note: 'J2C Certification'

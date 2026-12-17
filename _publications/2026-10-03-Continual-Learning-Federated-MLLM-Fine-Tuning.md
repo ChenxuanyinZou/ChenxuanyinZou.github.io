@@ -9,7 +9,7 @@ venue: 'IEEE Journal of Selected Topics in Signal Processing'
 thumbnail: "pubs/2026-jstsp-fedcmm.png"
 badge: "IEEE JSTSP 2026"
 authors_short: "Liu J., Zou C., Ren J., Fang G., Li C., Wang Y., Ma Z., and Hu B."
-summary: "FedCMM mitigates catastrophic forgetting when fine-tuning multimodal LLMs in federated continual learning, via modality-aware elastic regularization, synthetic replay and similarity-aware aggregation."
+summary: "Federated continual fine-tuning of multimodal LLMs that mitigates catastrophic forgetting."
 authors: 'Jing Liu, Chenxuanyin Zou, Jiayang Ren, Gaoyun Fang, Chengfang Li, Yan Wang, Zhenchao Ma, Bo Hu'
 venue_short: 'IEEE Journal of Selected Topics in Signal Processing (JSTSP), 2026'
 arxivurl: 'https://arxiv.org/abs/2607.12112'

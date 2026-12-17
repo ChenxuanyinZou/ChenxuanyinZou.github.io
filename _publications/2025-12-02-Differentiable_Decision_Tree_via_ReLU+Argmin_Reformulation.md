@@ -9,7 +9,7 @@ venue: '39th Conference on Neural Information Processing Systems'
 thumbnail: "pubs/2025-neurips-raddt.png"
 badge: "NeurIPS 2025"
 authors_short: "Mao Q., Ren J., Wang Y., Zou C., Zheng J., and Cao Y."
-summary: "RADDT: an exact \"ReLU+Argmin\" reformulation of hard-split oblique trees that enables gradient-based training of deep trees on million-scale datasets with multi-GPU parallelism."
+summary: "Exact ReLU+Argmin reformulation enabling gradient training of deep hard-split trees."
 authors: 'Qiangqiang Mao, Jiayang Ren, Yixiu Wang, Chenxuanyin Zou, Jingjing Zheng, Yankai Cao'
 venue_short: 'NeurIPS 2025'
 note: 'Spotlight Paper'
