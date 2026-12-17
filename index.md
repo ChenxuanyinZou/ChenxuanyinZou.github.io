@@ -26,13 +26,9 @@ My research develops **optimization algorithms for interpretable machine learnin
 
 News
 ======
-
-<div class="home-news">
-{% for post in site.posts limit:5 %}
-  <div class="home-news__row">
-    <div class="home-news__date">{{ post.date | date: "%b %Y" | upcase }}</div>
-    <div class="home-news__text">{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
-  </div>
+<ul style="list-style:none;margin-left:0">
+{% for post in site.posts limit:4 %}
+  <li style="margin-bottom:0.4em"><strong>{{ post.date | date: "%Y.%m" }}</strong> &nbsp; {{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</li>
 {% endfor %}
-</div>
-<p class="home-news__more"><a href="{{ base_path }}/news/">Show all news →</a></p>
+</ul>
+<p style="margin-top:-0.4em"><a href="{{ base_path }}/news/">All news →</a></p>
