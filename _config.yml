@@ -27,7 +27,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Chenxuanyin Zou"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Student, University of British Columbia, Vancouver, Canada"
+  bio              : "PhD Student<br>University of British Columbia<br>Vancouver, Canada"
   location         : # "Vancouver, Canada"
   employer         : # "University of British Columbia"
   uri              : # URL
@@ -68,7 +68,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "chenxuanyin-zou-8ab4b925a"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

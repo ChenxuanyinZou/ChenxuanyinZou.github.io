@@ -161,3 +161,19 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
   content: ""; position: absolute; background: #2a6f7f;
   left: 1.5%; top: 65.5%; width: 11.5%; height: 31.5%;
 }
+
+/* Sidebar links as an icon-only row (desktop); mobile dropdown keeps labels */
+@media (min-width: 925px) {
+  .author__urls.social-icons {
+    display: flex !important; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 0.4em; max-width: 175px;
+    padding: 0; margin-top: 0.6em; border: 0; box-shadow: none; background: transparent;
+  }
+  .author__urls.social-icons::before, .author__urls.social-icons::after { display: none; }
+  .author__urls.social-icons li { margin: 0; padding: 0; }
+  .author__urls.social-icons li a { display: inline-block; padding: 0.15em 0.1em; }
+  .author__urls.social-icons li a i, .author__urls.social-icons li a i::before { color: #5b6270 !important; }
+  .author__urls.social-icons li a:hover i, .author__urls.social-icons li a:hover i::before { color: var(--pub-venue) !important; }
+  .author__urls.social-icons li a i { font-size: 1.4rem; width: auto; margin: 0; padding: 0; }
+  html[data-theme="dark"] .author__urls.social-icons li a i, html[data-theme="dark"] .author__urls.social-icons li a i::before { color: #c3c8d0 !important; }
+  .author__urls.social-icons .author__link-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
