@@ -89,3 +89,14 @@ html[data-theme="dark"] {
   .cv3 { grid-template-columns: 1fr; }
   .cv3-m, .cv3-r { text-align: left; }
 }
+
+/* News page: dated headline + quote-style note */
+.news-list { margin-top: 0.4em; }
+.news-item { margin: 0 0 1.5em 0.4em; }
+.news-item__title { font-weight: 700; font-size: 0.98em; color: var(--pub-venue); margin-bottom: 0.45em; }
+.news-item__body {
+  font-size: 0.88em; line-height: 1.6; color: var(--pub-authors);
+  background: rgba(0, 0, 0, 0.035); border-left: 4px solid var(--pub-authors);
+  padding: 0.6em 1em; margin-left: 0.6em;
+}
+html[data-theme="dark"] .news-item__body { background: rgba(255, 255, 255, 0.05); }
