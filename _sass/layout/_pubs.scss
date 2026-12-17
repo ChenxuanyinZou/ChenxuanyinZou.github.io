@@ -202,3 +202,9 @@ html[data-theme="dark"] .page__footer { background-color: var(--global-footer-bg
 .site-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3em 1.5em; font-size: 0.78rem; color: #6b7280; }
 .site-foot a { color: inherit; text-decoration: underline; text-decoration-color: rgba(107,114,128,.4); }
 .site-foot a:hover { color: var(--pub-venue); }
+
+/* Homepage contact block */
+.contact { margin-top: 0.6em; }
+.contact__row { display: flex; align-items: baseline; gap: 0.9em; margin-bottom: 0.7em; line-height: 1.6; }
+.contact__row i { width: 1.1em; text-align: center; color: var(--pub-venue); flex: 0 0 auto; }
+.contact__row a { color: var(--pub-venue); }

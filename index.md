@@ -45,3 +45,10 @@ Selected Publications
 {% endfor %}
 </div>
 <p><a href="{{ base_path }}/publications/">All publications →</a></p>
+
+Contact
+======
+<div class="contact">
+  <div class="contact__row"><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
+  <div class="contact__row"><i class="fas fa-location-dot" aria-hidden="true"></i><div>Department of Chemical and Biological Engineering<br>University of British Columbia<br>2360 East Mall, Vancouver, BC V6T 1Z3, Canada</div></div>
+</div>
