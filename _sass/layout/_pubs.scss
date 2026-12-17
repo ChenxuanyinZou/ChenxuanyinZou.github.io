@@ -193,3 +193,12 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
   html[data-theme="dark"] .author__urls.social-icons li a i, html[data-theme="dark"] .author__urls.social-icons li a i::before { color: #c3c8d0 !important; }
   .author__urls.social-icons .author__link-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+
+/* Footer: one light line, copyright left, credits right */
+.page__footer { background-color: #f6f7f9; border-top: 1px solid #e6e8eb; }
+.page__footer::before { display: none; }
+html[data-theme="dark"] .page__footer { background-color: var(--global-footer-bg-color); border-top-color: var(--global-border-color); }
+.page__footer footer { max-width: 1080px; margin: 0 auto; padding: 1.1em 1em; }
+.site-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3em 1.5em; font-size: 0.78rem; color: #6b7280; }
+.site-foot a { color: inherit; text-decoration: underline; text-decoration-color: rgba(107,114,128,.4); }
+.site-foot a:hover { color: var(--pub-venue); }
