@@ -154,5 +154,10 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
 }
 
 /* Visitor map at the bottom of the sidebar */
-.author__visitor-map { margin-top: 1.2em; }
-.author__visitor-map img { width: 100%; max-width: 175px; height: auto; border-radius: 4px; display: block; }
+.author__visitor-map { margin-top: 1.2em; position: relative; max-width: 175px; }
+.author__visitor-map img { width: 100%; height: auto; border-radius: 4px; display: block; }
+/* hide the static image's non-functional +/- zoom buttons (x 4-20, y 75-107 of 180x112) */
+.author__visitor-map::after {
+  content: ""; position: absolute; background: #2a6f7f;
+  left: 1.5%; top: 65.5%; width: 11.5%; height: 31.5%;
+}
