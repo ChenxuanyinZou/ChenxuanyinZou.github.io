@@ -54,7 +54,16 @@ html[data-theme="dark"] {
 .pub-hl__authors { margin-bottom: 0.15em; color: var(--pub-authors); strong { color: var(--pub-me); } }
 .pub-hl__venue { color: var(--pub-venue); }
 .pub-hl__summary { margin: 0.5em 0; text-align: justify; color: var(--pub-summary); }
-.pub-hl__links a { margin-right: 1em; font-size: 0.9em; white-space: nowrap; text-decoration: none; }
+.pub-hl__links { display: flex; flex-wrap: wrap; gap: 0.4em; margin-top: 0.4em; }
+.pub-hl__links a, .pub-award {
+  display: inline-flex; align-items: center; gap: 0.35em;
+  font-size: 0.78em; line-height: 1.6; white-space: nowrap; text-decoration: none;
+  padding: 0.05em 0.6em; border-radius: 4px;
+}
+.pub-hl__links a { border: 1px solid var(--cv-rule); color: var(--pub-authors); }
+.pub-hl__links a:hover { border-color: var(--pub-venue); color: var(--pub-venue); }
+.pub-award { background: #fdf3d3; border: 1px solid #f1d98b; color: #8a6a14; font-weight: 600; }
+html[data-theme="dark"] .pub-award { background: rgba(241, 217, 139, 0.14); border-color: rgba(241, 217, 139, 0.4); color: #f1d98b; }
 
 @media (max-width: 640px) {
   .pub-hl { flex-direction: column; }

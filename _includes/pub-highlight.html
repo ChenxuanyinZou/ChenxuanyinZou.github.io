@@ -7,9 +7,10 @@
   <div class="pub-hl__body">
     <div class="pub-hl__title">{% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</div>
     <div class="pub-hl__authors">{{ post.authors_short | replace: "Zou C.", "<strong>Zou C.</strong>" }}</div>
-    <div class="pub-hl__venue"><em>{{ post.venue }}</em>{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}.{% if post.note %} <strong>{{ post.note }}</strong>.{% endif %}</div>
+    <div class="pub-hl__venue"><em>{{ post.venue }}</em>{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}.</div>
     {% if post.summary %}<p class="pub-hl__summary">{{ post.summary }}</p>{% endif %}
     <div class="pub-hl__links">
+      {% if post.note %}<span class="pub-award"><i class="fas fa-award"></i> {{ post.note }}</span>{% endif %}
       {% if post.paperurl %}<a href="{{ post.paperurl }}" title="Paper"><i class="fas fa-file-pdf"></i> Paper</a>{% endif %}
       {% if post.arxivurl and post.arxivurl != post.paperurl %}<a href="{{ post.arxivurl }}" title="arXiv"><i class="ai ai-arxiv"></i> arXiv</a>{% endif %}
       {% if post.codeurl %}<a href="{{ post.codeurl }}" title="Code"><i class="fab fa-github"></i> Code</a>{% endif %}
