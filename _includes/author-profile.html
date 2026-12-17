@@ -177,10 +177,30 @@
       <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
       {% endif %}      
     </ul>
-    {% if jekyll.environment == "production" %}
-    <div class="author__visitor-map">
-      <img src="https://mapmyvisitors.com/map.png?d=tHz9oonV_MUuDHO45uEr2K4skQIGoMgMg7-HnB4Yvac&cl=ffffff&co=2a6f7f" alt="Visitor map" loading="lazy">
-    </div>
-    {% endif %}
   </div>
+
+  {% if page.url == "/" %}
+  <nav class="side-toc" aria-label="Contents">
+    <div class="side-toc__title">Contents</div>
+    <ul>
+      <li><a href="#about-me">About Me</a></li>
+      <li><a href="#recent-news">Recent News</a></li>
+      <li><a href="#selected-publications">Selected Publications</a></li>
+    </ul>
+  </nav>
+  <script>
+    (function () {
+      var links = [].slice.call(document.querySelectorAll(".side-toc a"));
+      function update() {
+        var secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+        var y = window.scrollY + 120, idx = 0;
+        secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top + window.scrollY <= y) idx = i; });
+        if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) idx = secs.length - 1;
+        links.forEach(function (a, i) { a.classList.toggle("is-active", i === idx); });
+      }
+      window.addEventListener("scroll", update, { passive: true });
+      window.addEventListener("load", update); document.addEventListener("DOMContentLoaded", update);
+    })();
+  </script>
+  {% endif %}
 </div>
