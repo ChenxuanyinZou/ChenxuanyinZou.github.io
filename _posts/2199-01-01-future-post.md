@@ -6,4 +6,4 @@ tags:
   - paper accepted
 ---
 
-Our work "[Differentiable Decision Tree via "ReLU+Argmin" Reformulation](https://openreview.net/forum?id=F11iEhKoYp)" is accepted as a Spotlight paper at the Conference on Neural Information Processing Systems (NeurIPS 2025).
+Our paper "[Differentiable Decision Tree via "ReLU+Argmin" Reformulation](https://openreview.net/forum?id=F11iEhKoYp)" is accepted as a Spotlight paper at the Conference on Neural Information Processing Systems (NeurIPS 2025).

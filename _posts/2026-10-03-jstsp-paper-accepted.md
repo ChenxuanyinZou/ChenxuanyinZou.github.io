@@ -6,4 +6,4 @@ tags:
   - paper accepted
 ---
 
-Our work "[Continual Learning with Elastic Regularization and Synthetic Replay for Federated MLLM Fine-Tuning](https://arxiv.org/abs/2607.12112)" is accepted by _IEEE Journal of Selected Topics in Signal Processing_.
+Our paper "[Continual Learning with Elastic Regularization and Synthetic Replay for Federated MLLM Fine-Tuning](https://arxiv.org/abs/2607.12112)" is accepted by _IEEE Journal of Selected Topics in Signal Processing_.

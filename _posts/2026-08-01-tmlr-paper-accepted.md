@@ -6,4 +6,4 @@ tags:
   - paper accepted
 ---
 
-My first-author paper "[A Moving-Horizon Approximate Branch-and-Reduce Method for Deep Classification Trees](https://openreview.net/forum?id=4Sq5Byd4yS)" is accepted by _Transactions on Machine Learning Research_ with **J2C Certification**.
+Our paper "[A Moving-Horizon Approximate Branch-and-Reduce Method for Deep Classification Trees](https://openreview.net/forum?id=4Sq5Byd4yS)" is accepted by _Transactions on Machine Learning Research_ with **J2C Certification**.
