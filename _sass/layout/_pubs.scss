@@ -142,12 +142,20 @@ html[data-theme="dark"] .masthead { background-image: url("data:image/svg+xml,%3
 .masthead .greedy-nav, .masthead .greedy-nav button, .masthead .masthead__menu-item, .masthead .visible-links li { background: transparent; }
 @media (max-width: 900px) { .masthead { background-image: none !important; } }
 
-/* Home sits centered over the photo; the other items start at the About Me column */
+/* Centered two-column layout on wide screens:
+   [sidebar 200px][gap 48px][content], whole block max 1080px and centered.
+   Masthead uses the same container so Home sits over the photo and the
+   other nav items start at the content column. */
 @media (min-width: 925px) {
-  .masthead .greedy-nav .visible-links { margin-left: calc(21.28% - 1rem); }
+  #main, .masthead__inner-wrap { max-width: 1080px !important; }
+  .sidebar { width: 200px !important; max-width: 200px !important; padding-right: 0; }
+  .page, .archive {
+    width: calc(100% - 248px) !important; float: right;
+    padding-left: 0 !important; padding-right: 0 !important; margin-right: 0 !important;
+  }
+  .masthead .greedy-nav .visible-links { margin-left: calc(248px - 1rem); }
   .masthead .greedy-nav .visible-links li:first-child {
-    /* centered over the sidebar photo: photo width = min(175px, 15.05vw) since the sidebar is position:fixed */
-    position: absolute; left: min(87.5px, 7.523vw); top: 50%; transform: translate(-50%, -50%);
+    position: absolute; left: 87.5px; top: 50%; transform: translate(-50%, -50%);
     padding: 0; margin: 0; width: auto;
   }
   .masthead .greedy-nav .visible-links li:first-child a { margin-right: 0; }
