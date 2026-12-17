@@ -50,7 +50,7 @@ Experience
   <div class="cv3-r">Sep. 2024 – Jan. 2026<br><span class="cv3-sub"></span></div>
 </div>
 <div class="cv3">
-  <div class="cv3-l"><strong>Summer School on Renewable Energy Forecasting &amp; Modeling</strong><br><span class="cv3-sub">Mixed-integer programming for power-grid supply planning in Northern BC</span></div>
+  <div class="cv3-l"><strong>Renewable Energy Forecasting &amp; Modeling</strong><br><span class="cv3-sub">Mixed-integer programming for power-grid supply planning</span></div>
   <div class="cv3-m">Kelowna, Canada<br><span class="cv3-sub">BIRS / UBC Okanagan</span></div>
   <div class="cv3-r">Jul. – Aug. 2024<br><span class="cv3-sub"></span></div>
 </div>
