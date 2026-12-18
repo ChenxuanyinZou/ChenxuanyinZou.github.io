@@ -208,3 +208,13 @@ html[data-theme="dark"] .page__footer { background-color: var(--global-footer-bg
 .contact__row { display: flex; align-items: baseline; gap: 0.9em; margin-bottom: 0.7em; line-height: 1.6; }
 .contact__row i { width: 1.1em; text-align: center; color: var(--pub-venue); flex: 0 0 auto; }
 .contact__row a { color: var(--pub-venue); }
+
+/* Masthead nav: grey links, current page in accent colour with a short underline */
+.masthead .visible-links li:not(:first-child):not(#theme-toggle) a { color: #5b6270; position: relative; }
+.masthead .visible-links li:not(:first-child):not(#theme-toggle) a:hover { color: var(--pub-venue); }
+.masthead .visible-links a.is-active { color: var(--pub-venue) !important; }
+.masthead .visible-links a.is-active::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0.15rem;
+  height: 2px; border-radius: 2px; background: var(--pub-venue);
+}
+html[data-theme="dark"] .masthead .visible-links li:not(:first-child):not(#theme-toggle) a { color: #c3c8d0; }

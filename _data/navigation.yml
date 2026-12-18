@@ -2,6 +2,9 @@
 # (Talks page still exists at /talks/ but is not linked here.)
 
 main:
+  - title: "About"
+    url: /
+
   - title: "Publications"
     url: /publications/
 
