@@ -1,5 +1,5 @@
 {
-	"name": "OOjs UI icon academic-progressive",
+	"name": "Chenxuanyin Zou",
 	"icons": [
 		{
 			"src": "/images/favicon-192x192.png",
@@ -11,5 +11,8 @@
 			"sizes": "512x512",
 			"type": "image/png"
 		}
-	]
+	],
+	"short_name": "CZ",
+	"theme_color": "#2a6f7f",
+	"background_color": "#ffffff"
 }
