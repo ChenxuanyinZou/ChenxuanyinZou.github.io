@@ -1,5 +1,6 @@
 ---
 title: 'One paper is accepted by NeurIPS 2025 as Spotlight'
+icon: fa-file-lines
 date: 2025-09-17
 permalink: /posts/2025/09/neurips-2025-spotlight/
 tags:

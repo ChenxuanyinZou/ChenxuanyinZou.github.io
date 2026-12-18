@@ -1,0 +1,23 @@
+{% comment %}
+  Timeline of news posts. Items older than 12 months (relative to build time)
+  are hidden behind a "Show all news" toggle.
+{% endcomment %}
+{% assign news_cutoff = site.time | date: "%s" | minus: 31536000 %}
+{% assign news_total = site.posts | size %}
+{% assign news_hidden = 0 %}
+<ul class="tl" id="news-timeline">
+{% for post in site.posts %}
+  {% assign post_ts = post.date | date: "%s" | plus: 0 %}
+  {% if post_ts < news_cutoff %}{% assign older = true %}{% assign news_hidden = news_hidden | plus: 1 %}{% else %}{% assign older = false %}{% endif %}
+  <li class="tl__item{% if older %} tl__item--more{% endif %}">
+    <div class="tl__date">{{ post.date | date: "%b %Y" | upcase }}</div>
+    <div class="tl__icon"><i class="fas {{ post.icon | default: 'fa-newspaper' }}" aria-hidden="true"></i></div>
+    <div class="tl__body">{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
+  </li>
+{% endfor %}
+</ul>
+{% if news_hidden > 0 %}
+<button type="button" class="tl__toggle" aria-expanded="false" onclick="var t=document.getElementById('news-timeline');var o=t.classList.toggle('tl--open');this.setAttribute('aria-expanded',o);this.querySelector('span').textContent=o?'Show recent news':'Show all news ({{ news_total }})';">
+  <span>Show all news ({{ news_total }})</span> <i class="fas fa-chevron-down" aria-hidden="true"></i>
+</button>
+{% endif %}
