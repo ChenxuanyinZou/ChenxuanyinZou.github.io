@@ -24,7 +24,7 @@ My research develops **optimization algorithms for interpretable machine learnin
 - Constrained optimal control of nonlinear systems.
 - Data-driven monitoring and forecasting for process systems.
 
-Recent News
+News
 ======
 {% include news-timeline.html %}
 

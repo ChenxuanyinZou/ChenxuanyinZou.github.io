@@ -1,13 +1,17 @@
 ---
-layout: archive
+layout: null
 permalink: /news/
-title: "News"
-author_profile: true
-hide_title: true
+sitemap: false
 redirect_from:
   - /wordpress/blog-posts/
   - /year-archive/
 ---
-
-{% include base_path %}
-{% include news-timeline.html all=true %}
+{% include base_path %}<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>News - {{ site.title }}</title>
+<link rel="canonical" href="{{ base_path }}/#news">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ base_path }}/#news">
+<script>location.replace("{{ base_path }}/#news");</script>
+</head><body><p>News has moved to the <a href="{{ base_path }}/#news">homepage</a>.</p></body></html>
