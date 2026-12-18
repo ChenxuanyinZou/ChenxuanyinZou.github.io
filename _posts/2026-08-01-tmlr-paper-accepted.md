@@ -1,6 +1,5 @@
 ---
 title: 'One paper is accepted by TMLR with J2C Certification'
-icon: fa-file-lines
 date: 2026-08-01
 permalink: /posts/2026/08/tmlr-paper-accepted/
 tags:

@@ -1,23 +1,25 @@
 {% comment %}
-  Timeline of news posts. Items older than 12 months (relative to build time)
-  are hidden behind a "Show all news" toggle.
+  Homepage news list: date on the left, text on the right.
+  - Items from the last 90 days (relative to build time) get a NEW badge.
+  - Items older than 12 months are hidden behind a "Show all news" toggle.
 {% endcomment %}
-{% assign news_cutoff = site.time | date: "%s" | minus: 31536000 %}
+{% assign now_ts = site.time | date: "%s" | plus: 0 %}
+{% assign news_cutoff = now_ts | minus: 31536000 %}
+{% assign new_cutoff = now_ts | minus: 7776000 %}
 {% assign news_total = site.posts | size %}
 {% assign news_hidden = 0 %}
-<ul class="tl" id="news-timeline">
+<ul class="nl" id="news-list">
 {% for post in site.posts %}
   {% assign post_ts = post.date | date: "%s" | plus: 0 %}
   {% if post_ts < news_cutoff %}{% assign older = true %}{% assign news_hidden = news_hidden | plus: 1 %}{% else %}{% assign older = false %}{% endif %}
-  <li class="tl__item{% if older %} tl__item--more{% endif %}">
-    <div class="tl__date">{{ post.date | date: "%b %Y" | upcase }}</div>
-    <div class="tl__icon"><i class="fas {{ post.icon | default: 'fa-newspaper' }}" aria-hidden="true"></i></div>
-    <div class="tl__body">{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
+  <li class="nl__item{% if older %} nl__item--more{% endif %}">
+    <div class="nl__date">{{ post.date | date: "%b %Y" }}</div>
+    <div class="nl__body">{% if post_ts >= new_cutoff %}<span class="nl__new">NEW</span>{% endif %}{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
   </li>
 {% endfor %}
 </ul>
 {% if news_hidden > 0 %}
-<button type="button" class="tl__toggle" aria-expanded="false" onclick="var t=document.getElementById('news-timeline');var o=t.classList.toggle('tl--open');this.setAttribute('aria-expanded',o);this.querySelector('span').textContent=o?'Show recent news':'Show all news ({{ news_total }})';">
+<button type="button" class="nl__toggle" aria-expanded="false" onclick="var t=document.getElementById('news-list');var o=t.classList.toggle('nl--open');this.setAttribute('aria-expanded',o);this.querySelector('span').textContent=o?'Show recent news':'Show all news ({{ news_total }})';">
   <span>Show all news ({{ news_total }})</span> <i class="fas fa-chevron-down" aria-hidden="true"></i>
 </button>
 {% endif %}

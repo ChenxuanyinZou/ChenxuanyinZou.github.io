@@ -1,6 +1,5 @@
 ---
 title: 'One paper is accepted by IEEE Journal of Selected Topics in Signal Processing'
-icon: fa-file-lines
 date: 2026-10-03
 permalink: /posts/2026/10/jstsp-paper-accepted/
 tags:
