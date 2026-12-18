@@ -10,11 +10,4 @@ redirect_from:
 ---
 
 {% include base_path %}
-<div class="news-list">
-{% for post in site.posts %}
-  <div class="news-item" data-toc-year="{{ post.date | date: '%Y' }}">
-    <div class="news-item__title">{{ post.date | date: "%Y-%m" }}: {{ post.title }}</div>
-    <div class="news-item__body">{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
-  </div>
-{% endfor %}
-</div>
+{% include news-timeline.html all=true %}

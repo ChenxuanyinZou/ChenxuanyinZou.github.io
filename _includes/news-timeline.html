@@ -1,5 +1,6 @@
 {% comment %}
-  Homepage news list: date on the left, text on the right.
+  News list: date on the left, text on the right.
+  Pass all=true (News page) to show every item without the toggle.
   - Items from the last 90 days (relative to build time) get a NEW badge.
   - Items older than 12 months are hidden behind a "Show all news" toggle.
 {% endcomment %}
@@ -8,11 +9,11 @@
 {% assign new_cutoff = now_ts | minus: 7776000 %}
 {% assign news_total = site.posts | size %}
 {% assign news_hidden = 0 %}
-<ul class="nl" id="news-list">
+<ul class="nl{% if include.all %} nl--page{% endif %}" id="news-list">
 {% for post in site.posts %}
   {% assign post_ts = post.date | date: "%s" | plus: 0 %}
-  {% if post_ts < news_cutoff %}{% assign older = true %}{% assign news_hidden = news_hidden | plus: 1 %}{% else %}{% assign older = false %}{% endif %}
-  <li class="nl__item{% if older %} nl__item--more{% endif %}">
+  {% if post_ts < news_cutoff and include.all != true %}{% assign older = true %}{% assign news_hidden = news_hidden | plus: 1 %}{% else %}{% assign older = false %}{% endif %}
+  <li class="nl__item{% if older %} nl__item--more{% endif %}" data-toc-year="{{ post.date | date: '%Y' }}">
     <div class="nl__date">{{ post.date | date: "%b %Y" }}</div>
     <div class="nl__body">{% if post_ts >= new_cutoff %}<span class="nl__new">NEW</span>{% endif %}{{ post.content | remove: "<p>" | remove: "</p>" | strip_newlines }}</div>
   </li>
