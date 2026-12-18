@@ -213,8 +213,15 @@ html[data-theme="dark"] .page__footer { background-color: var(--global-footer-bg
 .masthead .visible-links li:not(:first-child):not(#theme-toggle) a { color: #5b6270; position: relative; }
 .masthead .visible-links li:not(:first-child):not(#theme-toggle) a:hover { color: var(--pub-venue); }
 .masthead .visible-links a.is-active { color: var(--pub-venue) !important; }
-.masthead .visible-links a.is-active::after {
+/* underline: grows from the centre on hover, stays full on the current page */
+.masthead .visible-links li:not(:first-child):not(#theme-toggle) a::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0.15rem;
   height: 2px; border-radius: 2px; background: var(--pub-venue);
+  transform: scaleX(0); opacity: 0.5; transition: transform 0.22s ease, opacity 0.22s ease;
 }
+.masthead .visible-links li:not(:first-child):not(#theme-toggle) a { transition: color 0.2s ease; }
+.masthead .visible-links li:not(:first-child):not(#theme-toggle) a:hover::after { transform: scaleX(1); }
+.masthead .visible-links a.is-active::after { transform: scaleX(1) !important; opacity: 1 !important; }
+.masthead #theme-toggle a { transition: color 0.2s ease, transform 0.3s ease; }
+.masthead #theme-toggle a:hover { color: var(--pub-venue); transform: rotate(30deg); }
 html[data-theme="dark"] .masthead .visible-links li:not(:first-child):not(#theme-toggle) a { color: #c3c8d0; }
